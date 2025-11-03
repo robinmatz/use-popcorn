@@ -5,17 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f643e3f9-fe2c-4cd5-9332-5b89a7203677" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/components/MovieDetails.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/components/MovieList.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/App.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/Box.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Box.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/ErrorMessage.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/ErrorMessage.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/Loader.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Loader.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/Logo.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Logo.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/Main.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Main.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/NavBar.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/NavBar.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/NumResults.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/NumResults.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/components/Search.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Search.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -98,7 +88,7 @@
       <workItem from="1761967183799" duration="438000" />
       <workItem from="1761969203618" duration="3278000" />
       <workItem from="1762051319558" duration="2201000" />
-      <workItem from="1762141680657" duration="592000" />
+      <workItem from="1762141680657" duration="1622000" />
     </task>
     <servers />
   </component>
