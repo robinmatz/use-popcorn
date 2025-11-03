@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { useKey } from "../hooks/useKey";
 
 export default function Search({ query, setQuery }) {
   const inputElement = useRef(null);
@@ -7,22 +8,12 @@ export default function Search({ query, setQuery }) {
     inputElement.current.focus();
   }, []);
 
-  useEffect(() => {
-    function callback(e) {
-      if (document.activeElement === inputElement.current) {
-        return;
-      }
+  useKey("Enter", () => {
+    if (document.activeElement === inputElement.current) return;
 
-      if (e.code === "Enter") {
-        inputElement.current.focus();
-        setQuery("");
-      }
-    }
-
-    document.addEventListener("keydown", callback);
-    return () => document.removeEventListener("keydown", callback);
-  }, [setQuery]);
-
+    inputElement.current.focus();
+    setQuery("");
+  });
   return (
     <input
       className="search"
