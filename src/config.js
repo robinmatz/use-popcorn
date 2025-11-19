@@ -1,1 +1,1 @@
-export const KEY = "b4ae614c";
+export const SERVER_URL = process.env.REACT_APP_SERVER_URL;

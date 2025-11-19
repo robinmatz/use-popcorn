@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import Loader from "./Loader";
 import StarRating from "./StarRating";
-import { KEY } from "../config";
 import { useKey } from "../hooks/useKey";
+import { SERVER_URL } from "../config";
 
 export default function MovieDetails({
   selectedId,
@@ -26,16 +26,16 @@ export default function MovieDetails({
   }, [userRating]);
 
   const {
-    Title: title,
-    Year: year,
-    Poster: poster,
-    Runtime: runtime,
+    title,
+    year,
+    poster,
+    runtime,
     imdbRating,
-    Plot: plot,
-    Released: released,
-    Actors: actors,
-    Director: director,
-    Genre: genre,
+    plot,
+    released,
+    actors,
+    director,
+    genre,
   } = movie;
 
   function handleAdd() {
@@ -62,9 +62,7 @@ export default function MovieDetails({
   useEffect(() => {
     async function getMovieDetails() {
       setIsLoading(true);
-      const res = await fetch(
-        `http://www.omdbapi.com/?apikey=${KEY}&i=${selectedId}`,
-      );
+      const res = await fetch(`${SERVER_URL}/api/movies/${selectedId}/details`);
       const data = await res.json();
       setMovie(data);
       setIsLoading(false);
