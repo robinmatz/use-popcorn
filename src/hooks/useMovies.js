@@ -19,12 +19,12 @@ export function useMovies(query, callback) {
           signal: controller.signal,
         });
 
+        if (res.status === 404) throw new Error("Movie not found");
+
         if (!res.ok)
           throw new Error("Something went wrong with fetching movies");
 
         const data = await res.json();
-
-        if (data.Response === "False") throw new Error("Movie not found");
         setMovies(data);
         setIsLoading(false);
       } catch (err) {
